@@ -1,6 +1,6 @@
 1.1.4
 
-* Fixed a problem that will cause Version Checker support to break on June 1st
+* Fixed a problem that will cause Version Checker support to break on 1 June 2020
 * Fixed mod description still referring to "red giant stars" as the source of fuel rather than nebulae
 
 

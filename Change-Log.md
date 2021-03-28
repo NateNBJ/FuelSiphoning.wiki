@@ -1,7 +1,7 @@
 Unreleased Changes
 
 * Updated compatibility to Starsector version 0.95a
-* Added "fuelPriceMult" setting, thanks to new API improvements
+* Added "fuelPriceMult" setting, thanks to new API improvements (it defaults to 1 - meaning no change from vanilla)
 
 
 1.1.4

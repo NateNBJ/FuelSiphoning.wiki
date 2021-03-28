@@ -1,3 +1,9 @@
+Unreleased Changes
+
+* Updated compatibility to Starsector version 0.95a
+* Added "fuelPriceMult" setting, thanks to new API improvements
+
+
 1.1.4
 
 * Fixed a problem that will cause Version Checker support to break on 1 June 2020

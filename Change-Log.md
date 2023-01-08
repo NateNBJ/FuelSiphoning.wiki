@@ -1,3 +1,9 @@
+1.2.1
+
+* Integrated with LunaLib to add a settings menu
+* Fixed the effect of "fuelPriceMult" setting applying more than once on subsequent reloads
+
+
 1.2.0
 
 * Updated compatibility to Starsector version 0.95a
